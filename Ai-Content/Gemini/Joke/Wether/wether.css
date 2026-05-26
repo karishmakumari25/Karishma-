@@ -1,0 +1,391 @@
+/* 🌍 Body */
+body{
+  margin:0;
+  padding:20px;
+
+  min-height:100vh;
+
+  /* 🌆 Professional Background */
+  background-image:url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* 🔥 Dark Overlay */
+body::before{
+  content:"";
+
+  position:fixed;
+
+  top:0;
+  left:0;
+
+  width:100%;
+  height:100%;
+
+  background:rgba(0,0,0,0.45);
+
+  z-index:-1;
+}
+
+
+
+/* 📦 Main Container */
+.weather-app{
+
+  width:390px;
+
+  padding:28px;
+
+  border-radius:28px;
+
+  background:rgba(20,20,20,0.55);
+
+  backdrop-filter:blur(14px);
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.35);
+
+  color:white;
+}
+
+
+
+/* 🔍 Search Section */
+.search-box{
+
+  display:flex;
+
+  gap:12px;
+}
+
+
+
+/* 🔎 Input */
+.search-box input{
+
+  flex:1;
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:14px;
+
+  outline:none;
+
+  font-size:16px;
+
+  background:white;
+
+  color:black;
+}
+
+
+
+/* 🔘 Button */
+.search-box button{
+
+  padding:15px 18px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:#1d4ed8;
+
+  color:white;
+
+  font-size:15px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+
+
+/* ✨ Hover */
+.search-box button:hover{
+
+  background:orangered;
+
+  transform:scale(1.05);
+}
+
+
+
+/* ☀ Weather Icon */
+.weather-icon{
+
+  text-align:center;
+
+  font-size:90px;
+
+  margin-top:25px;
+}
+
+
+
+/* 🌡 Temperature */
+.temperature{
+
+  text-align:center;
+
+  margin-top:10px;
+
+  color:white;
+}
+
+
+
+/* 🔥 Text Visibility */
+.temperature h1,
+.temperature p,
+.card h3,
+.card p,
+.hour-box p,
+.day{
+
+  color:white;
+}
+
+
+
+/* 🌡 Main Temp */
+.temperature h1{
+
+  font-size:58px;
+
+  margin:10px 0;
+}
+
+
+
+/* ☁ Weather Text */
+.temperature p{
+
+  font-size:22px;
+}
+
+
+
+/* 📦 Details Box */
+.details-box{
+
+  display:flex;
+
+  gap:15px;
+
+  margin-top:28px;
+}
+
+
+
+/* 💎 Top Cards */
+.card{
+
+  flex:1;
+
+  background:rgba(37,99,235,0.35);
+
+  padding:18px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  backdrop-filter:blur(10px);
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.25);
+
+  transition:0.3s;
+}
+
+
+
+/* ✨ Card Hover */
+.card:hover{
+
+  transform:translateY(-5px);
+
+  background:rgba(59,130,246,0.45);
+}
+
+
+
+/* ⏰ Hourly Forecast */
+.hourly-forecast{
+
+  display:flex;
+
+  gap:12px;
+
+  overflow-x:auto;
+
+  margin-top:28px;
+
+  padding-bottom:8px;
+}
+
+
+
+/* ⌚ Hour Box */
+.hour-box{
+
+  min-width:95px;
+
+  background:rgba(37,99,235,0.35);
+
+  padding:14px;
+
+  border-radius:18px;
+
+  text-align:center;
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(10px);
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.25);
+
+  transition:0.3s;
+
+  color:white;
+}
+
+
+
+/* ✨ Hover Effect */
+.hour-box:hover{
+
+  transform:translateY(-5px);
+
+  background:rgba(59,130,246,0.45);
+}
+
+
+
+/* 📅 Weekly Forecast */
+.weekly-forecast{
+
+  margin-top:28px;
+}
+
+
+
+/* 🗓 Day Box */
+.day{
+
+  background:linear-gradient(
+    to right,
+    rgba(139,92,246,0.45),
+    rgba(59,130,246,0.45)
+  );
+
+  padding:15px;
+
+  border-radius:16px;
+
+  margin-bottom:12px;
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(10px);
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.25);
+
+  transition:0.3s;
+
+  color:white;
+
+  font-weight:bold;
+}
+
+
+
+/* ✨ Day Hover */
+.day:hover{
+
+  transform:translateX(6px);
+
+  background:linear-gradient(
+    to right,
+    rgba(168,85,247,0.55),
+    rgba(96,165,250,0.55)
+  );
+}
+.weather-icon{
+    text-align: center;
+    margin-top: 25px;
+}
+.weather-icon img{
+    width: 120px;
+}
+.hour-box img{
+
+   width:45px;
+
+   margin:8px 0;
+}
+/* ⏰ Hour Box Image */
+.hour-box img{
+
+   width:45px;
+
+   margin:8px 0;
+}
+
+
+
+/* 📅 Day Box Layout */
+.day{
+
+   display:flex;
+
+   justify-content:space-between;
+
+   align-items:center;
+}
+
+
+
+/* 🌦 Weekly Forecast Icons */
+.day img{
+
+   width:40px;
+}
+
+
+
+/* 📱 Responsive */
+@media(max-width:450px){
+
+  body{
+    padding:12px;
+  }
+
+  .weather-app{
+    width:100%;
+  }
+
+  .details-box{
+    flex-direction:column;
+  }
+
+}

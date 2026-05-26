@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: lightcyan;
+}
+
+
+#getjoke{
+   background-color: lightslategrey;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#getjoke:hover{
+    color: #8e44ad;
+}
+
+
+#jokebox{
+    font-size: 20px;
+    color: #333;
+    margin-top: 20px;
+    padding: 15px;
+ word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    line-height: 1.5;
+}
+#container{
+    border: 2px solid #333;
+    border-radius: 15px;
+    background-color: palevioletred;
+    width: 280px;
+    max-width: 90%;
+    height: auto;
+
+    margin: 80px auto;   
+    padding: 25px;
+    text-align: center;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}

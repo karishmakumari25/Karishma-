@@ -1,0 +1,80 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111;
+}
+
+.clock{
+  width: 350px;
+  height: 350px;
+  border: 10px solid white;
+  border-radius: 50%;
+  position: relative;
+  background: black;
+}
+
+.number{
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  position: absolute;
+}
+
+.number1{ top: 25px; right: 85px; }
+.number2{ top: 85px; right: 25px; }
+.number3{ top: 155px; right: 10px; }
+.number4{ bottom: 85px; right: 25px; }
+.number5{ bottom: 25px; right: 85px; }
+.number6{ bottom: 5px; left: 165px; }
+.number7{ bottom: 25px; left: 85px; }
+.number8{ bottom: 85px; left: 25px; }
+.number9{ top: 155px; left: 10px; }
+.number10{ top: 85px; left: 15px; }
+.number11{ top: 25px; left: 75px; }
+.number12{ top: 5px; left: 155px; }
+
+.hand{
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  transform: translateX(-50%) rotate(0deg);
+  border-radius: 10px;
+}
+
+.hour{
+  width: 8px;
+  height: 80px;
+  background: white;
+}
+
+.minute{
+  width: 6px;
+  height: 110px;
+  background: lime;
+}
+
+.second{
+  width: 3px;
+  height: 130px;
+  background: red;
+}
+
+.center{
+  width: 15px;
+  height: 15px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}

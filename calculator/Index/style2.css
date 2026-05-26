@@ -1,0 +1,229 @@
+/* 🌈 Body Design */
+body{
+  margin:0;
+  height:100vh;
+
+  /* Gradient Background */
+  background: linear-gradient(to bottom, #4facfe, #00f2fe);
+
+  /* Center App */
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* 📦 Main Container */
+.weather-app{
+
+  width:350px;
+
+  /* Glass Effect */
+  background: rgba(255,255,255,0.2);
+
+  backdrop-filter: blur(10px);
+
+  padding:20px;
+
+  border-radius:20px;
+
+  box-shadow:0 0 20px rgba(0,0,0,0.2);
+
+  color:white;
+}
+
+
+
+/* 🔍 Search Section */
+.search-box{
+
+  display:flex;
+
+  gap:10px;
+}
+
+
+
+/* Input */
+.search-box input{
+
+  flex:1;
+
+  padding:12px;
+
+  border:none;
+
+  border-radius:10px;
+
+  outline:none;
+}
+
+
+
+/* Button */
+.search-box button{
+
+  padding:12px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:white;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+
+
+/* ✨ Hover Effect */
+.search-box button:hover{
+
+  background:black;
+
+  color:white;
+}
+
+
+
+/* ☀ Weather Icon */
+.weather-icon{
+
+  text-align:center;
+
+  font-size:80px;
+
+  margin-top:20px;
+}
+
+
+
+/* 🌡 Temperature */
+.temperature{
+
+  text-align:center;
+}
+
+
+
+.temperature h1{
+
+  font-size:50px;
+
+  margin:10px 0;
+}
+
+
+
+.temperature p{
+
+  font-size:20px;
+}
+
+
+
+/* 📦 Weather Details */
+.details-box{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  margin-top:20px;
+}
+
+
+
+/* Small Cards */
+.card{
+
+  width:30%;
+
+  background: rgba(255,255,255,0.2);
+
+  padding:10px;
+
+  border-radius:15px;
+
+  text-align:center;
+
+  backdrop-filter: blur(5px);
+}
+
+
+
+/* ⏰ Hourly Forecast */
+.hourly-forecast{
+
+  display:flex;
+
+  gap:10px;
+
+  overflow-x:auto;
+
+  margin-top:20px;
+}
+
+
+
+/* Hour Box */
+.hour-box{
+
+  min-width:80px;
+
+  background: rgba(255,255,255,0.2);
+
+  padding:10px;
+
+  border-radius:15px;
+
+  text-align:center;
+}
+
+
+
+/* 📅 Weekly Forecast */
+.weekly-forecast{
+
+  margin-top:20px;
+}
+
+
+
+/* Day Box */
+.day{
+
+  background: rgba(255,255,255,0.2);
+
+  padding:10px;
+
+  border-radius:10px;
+
+  margin-bottom:10px;
+}
+
+
+
+/* 📱 Responsive Design */
+@media(max-width:400px){
+
+  .weather-app{
+    width:90%;
+  }
+
+  .details-box{
+    flex-direction:column;
+
+    gap:10px;
+  }
+
+  .card{
+    width:100%;
+  }
+
+}
